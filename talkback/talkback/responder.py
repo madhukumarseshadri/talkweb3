@@ -10,6 +10,7 @@ from .formdata import *
 from .loader import *
 import re
 import os
+import importlib
 
 class responders:
 	""" factory .. ask me for uriresponder class .. """
@@ -73,28 +74,27 @@ class twresponder:
 	def makeresponder(self,appbasedir,module,environ,session=None,cookies=None):
 		""" we make it only here so that it uniform """
 
-		classname="myresponder"; instancename="this";
-		otype="ui"
-		if otype == "ui":
-			mybase="uiresponder"
-		else:
-			mybase="responder"
-
-		m=live(module,appbasedir+os.sep+'responders')
+		spec=importlib.util.spec_from_file_location("module.name", appbasedir +\
+		 os.sep + "responders" + os.sep + module + ".py")
+		m=importlib.util.module_from_spec(spec)
+		
 		if not m:
-			print ("responder.py:live> couldn't load module:"+ m.__name__ + '\n')
+			print ("responder.py:live> couldn't load module:"+ module + '\n')
 
-		if classname not in m.__dict__:
-			print ("responder.py:live> couldn't find class in " + str(m) +'\n')
-
-		aninstance=type.__new__(m.__dict__[classname],instancename,(),{})
+		spec.loader.exec_module(m)
+		
+		#classname="myresponder"; 
+		#instancename="this";
+		mybase="uiresponder"
+		
+		aninstance=m.myresponder("module.name." + mybase,(),{}) 
 
 		if not aninstance:
-			print (environ,"responder.py:live> couldn't instantiate :" + classname +'\n')
+			#print (environ,"responder.py:live> couldn't instantiate :" + classname +'\n')
+			print (environ,"responder.py:live> couldn't instantiate :" + mybase +'\n')
 			return
 
 		#qsaofa = http_transport.xtract_qs(qs)
-		
 		self.initresponder(aninstance,appbasedir,environ,session,cookies,module)
 		return aninstance
 

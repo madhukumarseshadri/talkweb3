@@ -9,7 +9,7 @@ long_description=open(md_path).read()
 
 setup(
     name = 'talkback',
-    version = '1.4',
+    version = '1.5',
     license = 'MIT License',
     url = 'https://www.github.com/madhukumarseshadri/talkweb3',
     description = "A responder framework to write responders to http requests",
@@ -27,7 +27,7 @@ setup(
         'Development Status :: 5 - Production/Stable',
         'Environment :: Web Environment',
         'Intended Audience :: Developers',
-        'License :: OSI Approved :: Apache Software License',
+        'License :: OSI Approved :: MIT License',
         'Operating System :: OS Independent',
         'Programming Language :: Python',
         'Topic :: Internet :: WWW/HTTP :: Dynamic Content',
