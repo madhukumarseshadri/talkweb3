@@ -9,7 +9,7 @@ long_description=open(md_path).read()
 
 setup(
     name = 'talksql',
-    version = '1.2',
+    version = '1.3',
     license = 'MIT License',
     url = 'https://www.github.com/madhukumarseshadri/talkweb3',
     description = "A utility package for sql work",

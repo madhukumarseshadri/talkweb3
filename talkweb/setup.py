@@ -9,7 +9,7 @@ long_description=open(md_path).read()
 
 setup(
     name = 'talkweb',
-    version = '1.3',
+    version = '1.4',
     license = 'MIT License',
     url = 'https://www.github.com/madhukumarseshadri/talkweb3',
     description = "A html to object framework",
