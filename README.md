@@ -1,8 +1,10 @@
 # Talkweb for python 3
 
-A python web framework for building web applications rapidly. 
+A python web framework for building web applications rapidly.
 
-It has three packages,
+A live example of this can be viewed at https://madhu.works. See repository https://github.com/madhukumarseshadri/5v for the source code.
+
+Details, it has three packages,
 1) talkweb - package to convert html to objects and work on the object tree
 2) talkback - write responders to url requests using this package
 3) talksql - get your sql work quickly done, use the code inside for managing the connector
@@ -15,7 +17,7 @@ pip3 install talkback
 pip3 install talksql
 ```
 
-Download github and deploy by install modules separately and in shell,
+Download from github and deploy by install modules separately and in shell,
 ```
 python setup.py install from talkback directory
 python setup.py install from talkweb directory
@@ -142,7 +144,9 @@ CREATE TABLE session (
 
 Testing
 
-* Packages are not tested for Windows and developed on Mac OS X. It should work on windows, there can some path issues, if found raise an issue in github. I don't have a windows setup to work on.
+* Packages are not tested for Windows, Linux and developed on Mac OS X. It should work on windows, there can some path issues, if found raise an issue in github. I don't have a windows setup to work on.
 * It's not perfect but stable and working well for web apps, issues, problems, features - create them in this repository, so they can fixed or added. 
+
+A live example of this can be viewed at https://madhu.works. See repository https://github.com/madhukumarseshadri/5v for the source code.
 
 
