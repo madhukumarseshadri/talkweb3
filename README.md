@@ -143,7 +143,8 @@ CREATE TABLE session (
 ```
 ## Web Application Architecture 
 
-<img width="640" height="363" alt="Screenshot 2026-12-14 at 4 44 18 PM" src="https://github.com/user-attachments/assets/c500bc56-f960-48f0-a0d8-6f72d421bdfc" />
+<img width="640" height="360" alt="Screenshot 2026-12-14 at 5 26 20 PM" src="https://github.com/user-attachments/assets/8b69e74d-588f-46ca-94aa-774abfccffe5" />
+
 
 ## Talkweb release history
 https://pypi.org/project/talkweb/#history
