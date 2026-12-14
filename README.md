@@ -141,14 +141,20 @@ CREATE TABLE session (
   lastused datetime DEFAULT NULL
 )
 ```
+## Web Application Architecture 
 
 <img width="640" height="363" alt="Screenshot 2026-12-14 at 4 44 18 PM" src="https://github.com/user-attachments/assets/c500bc56-f960-48f0-a0d8-6f72d421bdfc" />
 
-Testing
+## Talkweb release history
+https://pypi.org/project/talkweb/#history
 
-* Packages are not tested for Windows, Linux and developed on Mac OS X. It should work on windows, there can some path issues, if found raise an issue in github. I don't have a windows setup to work on.
+## Testing
+
+* Packages are not tested for Windows and Linux and developed on Mac OS X. It should work on windows, there can be some path issues, if found raise an issue in github. I don't have a windows setup to work on. I don't have linux setup as well.
 * It's not perfect but stable and working well for web apps, issues, problems, features - create them in this repository, so they can fixed or added. 
 
 A live example of this can be viewed at https://madhu.works. See repository https://github.com/madhukumarseshadri/5v for the source code.
+
+Soon, https://talkweb.org for support - if you are using talkweb.
 
 
