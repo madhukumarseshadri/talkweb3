@@ -142,6 +142,8 @@ CREATE TABLE session (
 )
 ```
 
+<img width="640" height="363" alt="Screenshot 2026-12-14 at 4 44 18 PM" src="https://github.com/user-attachments/assets/c500bc56-f960-48f0-a0d8-6f72d421bdfc" />
+
 Testing
 
 * Packages are not tested for Windows, Linux and developed on Mac OS X. It should work on windows, there can some path issues, if found raise an issue in github. I don't have a windows setup to work on.
