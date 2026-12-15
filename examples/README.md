@@ -58,7 +58,7 @@ http://localhost/twexamples/ajax-json
 http://localhost/twexamples/ajax-post
 http://localhost/twexamples/file file
 http://localhost/twexamples/getform
-http://localhost/twexamples/<module name>/simpleresponder 
+http://localhost/twexamples/<module-name>/simpleresponder 
 http://localhost/twexamples/postform
 http://localhost/twexamples/postform
 http://localhost/twexamples/requestheaders
